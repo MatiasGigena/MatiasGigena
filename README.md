@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://prtfolio-beta.vercel.app">Portfolio</a> ·
+  <a href="https://matiasgigena.vercel.app/">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/matias-gigena-7bk/">LinkedIn</a> ·
   <a href="mailto:matias.gigena7@outlook.es">Email</a>
 </p>
